@@ -1,7 +1,7 @@
 ## Note
 ### Add a Note
 To note a player use: `/note [Player] add [Text]`  
-Color Codes are allowed  
+Color codes are allowed.  
 Example:  
 `/note Hydroxycobalamin add &aHello &bWuzzup`
 ### Remove a Note
